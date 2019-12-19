@@ -13,3 +13,7 @@
   * Architectures/Platforms
 * IoT Integration Frameworks: NodeRED and folks
 * Interoperability frameworks: EdgeX, Fludge, ...
+
+## Resources
+
+* [Top edge computing trends to watch in 2020](https://searchcio.techtarget.com/tip/Top-edge-computing-trends-to-watch-in-2020?track=NL-1808&ad=931348&src=931348&asrc=EM_NLN_121550954&utm_medium=EM&utm_source=NLN&utm_campaign=20191218_A%20CIO%27s%20list%20of%20edge%20computing%20trends%20to%20keep%20an%20eye%20on%20in%202020)
