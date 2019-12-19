@@ -1,6 +1,6 @@
 # Edge Computing Practical Intro
 
-* What is Edge?
+* What is [Edge](https://github.com/aylabs/edge-practical-intro/wiki/Edge)?
 * Why Edge?
 * Edge and Open Source
 * Sensors and devices (hardware)
