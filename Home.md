@@ -20,3 +20,4 @@
 * [Eclipse Foundation Edge WG](https://eclipse-foundation.blog/2019/12/10/close-to-the-edge/) [News](http://linuxgizmos.com/eclipse-foundation-launches-edge-native-working-group/)
 * [Security Challenges](https://github.com/kubernetes/community/tree/master/wg-iot-edge/whitepapers/edge-security-challenges)
 * https://github.com/kubeedge/kubeedge
+* https://www.iiconsortium.org/fog-and-edge-white-papers.htm
