@@ -21,3 +21,4 @@
 * [Security Challenges](https://github.com/kubernetes/community/tree/master/wg-iot-edge/whitepapers/edge-security-challenges)
 * https://github.com/kubeedge/kubeedge
 * https://www.iiconsortium.org/fog-and-edge-white-papers.htm
+* https://www.rtinsights.com/why-the-industrial-iot-needs-an-open-source-edge-platform/
